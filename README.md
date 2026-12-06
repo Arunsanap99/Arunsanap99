@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Arunsanap99 👋
 
-<!--
-**Arunsanap99/Arunsanap99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build full-stack web applications and interactive products, and enjoy exploring practical ideas through code.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Web:** JavaScript, React, Node.js, Express
+- **Data and services:** MongoDB, Firebase
+- **Also exploring:** Java and data structures & algorithms
+
+## Selected projects
+
+- [Krishi Kavach](https://github.com/Arunsanap99/AI-powered-crop-protection-system) — an AI-powered crop protection platform for disease detection and farming insights.
+- [PulseBeat](https://github.com/Arunsanap99/plusbeat) — a Spotify-inspired music player with local and cloud libraries.
+- [WonderNest](https://github.com/Arunsanap99/wondernest) — a full-stack lodging platform with property management.
+- [CodeNest](https://github.com/Arunsanap99/CodeNest) — a platform for students to share and explore code assignments.
+
+## Find me
+
+- [GitHub](https://github.com/Arunsanap99)
