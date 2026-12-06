@@ -12,6 +12,9 @@
 <a href="https://arunsanap.netlify.app"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 <a href="https://github.com/Arunsanap99"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="https://leetcode.com/u/ArunSanap/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+<a href="https://github.com/Arunsanap99/Arunsanap99/blob/main/Arun_Sanap_Resume.pdf">
+  <img src="https://img.shields.io/badge/Resume-16A34A?style=for-the-badge&logo=readme&logoColor=white" alt="View Resume"/>
+</a>
 
 <br/><br/>
 
