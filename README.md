@@ -280,3 +280,10 @@ I regularly practise Data Structures and Algorithms to improve my logical thinki
     />
   </picture>
 </p>
+<h2>📊 3D Contribution Graph</h2>
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg"
+       width="100%"
+       alt="3D GitHub Contribution Graph"/>
+</p>
