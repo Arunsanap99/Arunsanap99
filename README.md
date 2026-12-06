@@ -1,15 +1,14 @@
 
 <!-- Profile Banner -->
 
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:7C3AED&height=220&section=header&text=Arun%20Sanap&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20Enthusiast&descAlignY=60&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:7C3AED&height=180&section=header&text=Arun%20Sanap&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20AI%20Enthusiast&descAlignY=60&descSize=18" width="100%"/>
 </p>
 
-<h1 align="center">Hi 👋, I'm Arun Sanap</h1>
-
-<h3 align="center">
-Full-Stack Developer | MERN Stack | Python | Generative AI Enthusiast
-</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=MERN+Stack+Developer;Python+%7C+NumPy+%7C+Pandas;Currently+Learning+Generative+AI;DSA+%7C+LeetCode;Building+SkillVerse+AI" alt="Animated Introduction"/>
+</p>
 
 <!-- Animated Introduction -->
 
